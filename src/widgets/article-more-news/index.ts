@@ -1,0 +1,1 @@
+export { ArticleMoreNews } from './ui/ArticleMoreNews';

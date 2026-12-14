@@ -1,0 +1,1 @@
+export { LatestNewsList } from './ui/LatestNewsList';

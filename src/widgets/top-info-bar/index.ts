@@ -1,0 +1,1 @@
+export { TopInfoBar } from './ui/TopInfoBar';

@@ -1,0 +1,1 @@
+export { RecentNewsBlock } from './ui/RecentNewsBlock';

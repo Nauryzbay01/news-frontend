@@ -1,0 +1,1 @@
+export type { CategoryResponse, CategoryCreateRequest, CategoryUpdateRequest } from '@/shared/api';
